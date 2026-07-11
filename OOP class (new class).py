@@ -31,3 +31,44 @@ snow_leopards = Leopards('snow','white','green-blue')
 print(snow_leopards.can_climb())
 print(snow_leopards.can_camouflage(False))
 print(snow_leopards.can_hunt())
+#omework 
+class cat:
+    def __init__(self):
+        print('cat is created.')
+    def whoAmI(self):
+        print('I am a cat.')
+    def hunt(self):
+        print('cats can hunt.')
+    def swim(self):
+        print('cats cant swim.')
+
+# create a cat instance
+big_cat = cat()
+# birdy.whoAmI()
+# birdy.fly()
+# birdy.swim()
+
+# child class
+class panther(cat):
+    # We write parent class/classes inside parenthesis
+    def __init__(self):
+        # first -> we call __init__() of Super class (super() == cat)
+        super().__init__()
+        print('Panther is created.')
+    # override the parent methods
+    def whoAmI(self):
+        print('I am an Panther.')
+    # Since all the cats can hunt -> panther also can hunt
+    # leave fly method as it is -> do not override
+    def hunt(self):
+        print('panther can hunt.')
+    # Owls have night vision
+    def sharp_claws(self):
+        print('Panther has sharp claws.')
+
+# create an Owl
+black_cat = panther()
+black_cat.whoAmI()
+black_cat.hunt()
+black_cat.swim()
+black_cat.sharp_claws()
